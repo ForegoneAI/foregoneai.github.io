@@ -641,7 +641,12 @@ body.menu-open .drawer__links li:nth-child(7) a { transition-delay: .44s; }
    each a half removes the argument entirely, and the copy gets to sit on flat
    black where small type belongs.
    ---------------------------------------------------------------------- */
-.hero--stage { align-items: center; padding-top: calc(var(--nav-h) + 4px); }
+.hero--stage {
+  align-items: center;
+  padding-top: calc(var(--nav-h) + 4px);
+  /* room for the "Backed by" strip on the hero floor */
+  padding-bottom: clamp(96px, 13vh, 132px);
+}
 .hero--stage .hero__in { width: 100%; }
 
 .stage {
@@ -883,6 +888,81 @@ body.menu-open .drawer__links li:nth-child(7) a { transition-delay: .44s; }
   font-size: .6rem;
 }
 @keyframes slide { to { transform: translateX(-50%); } }
+
+/* ==========================================================================
+   Partners — the "Backed by" strip on the hero floor, and the full section.
+   Logos are single-colour SVG symbols (see the sprite at the top of
+   index.html); each width is set by eye so the marks read at equal weight,
+   and the height follows from the symbol's own viewBox ratio.
+   ========================================================================== */
+.plogo {
+  display: block;
+  width: var(--w);
+  max-width: 100%;
+  height: auto;
+  color: var(--ink);
+}
+.plogo--nvidia { aspect-ratio: 164 / 37; }
+.plogo--eleven { aspect-ratio: 694 / 126; }
+
+.backed {
+  position: absolute;
+  left: 0; right: 0;
+  bottom: clamp(22px, 4.2vh, 44px);
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 2.6vw, 34px);
+}
+.backed__k {
+  font-family: var(--f-mono);
+  font-size: .6rem;
+  letter-spacing: .24em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+.backed__logos {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px clamp(22px, 3vw, 40px);
+}
+.backed .plogo { opacity: .72; transition: opacity .3s var(--e-out); }
+.backed .plogo:hover { opacity: 1; }
+.backed .plogo--nvidia { --w: 112px; }
+.backed .plogo--eleven { --w: 104px; }
+
+.partners { text-align: center; }
+.partners__k {
+  font-family: var(--f-body);
+  font-size: clamp(.8rem, 1.1vw, .95rem);
+  font-weight: 400;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  margin-bottom: clamp(40px, 6vw, 80px);
+}
+.partners__grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 240px));
+  justify-content: center;
+  align-items: center;
+  gap: clamp(40px, 6vw, 84px) clamp(20px, 4vw, 56px);
+}
+.partners__grid li { display: flex; justify-content: center; }
+.partners__grid .plogo--nvidia { --w: clamp(132px, 15vw, 200px); }
+.partners__grid .plogo--eleven { --w: clamp(124px, 14vw, 186px); }
+
+@media (max-width: 760px) {
+  .backed { gap: 14px; }
+  .backed__k { font-size: .55rem; }
+  .backed .plogo--nvidia { --w: 92px; }
+  .backed .plogo--eleven { --w: 86px; }
+  .partners__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 
 /* ==========================================================================
    Cards / grids
