@@ -904,6 +904,8 @@ body.menu-open .drawer__links li:nth-child(7) a { transition-delay: .44s; }
 }
 .plogo--nvidia { aspect-ratio: 164 / 37; }
 .plogo--eleven { aspect-ratio: 694 / 126; }
+.plogo--nebius { aspect-ratio: 111 / 18; }
+.plogo--aws    { aspect-ratio: 304 / 182; }
 
 .backed {
   position: absolute;
@@ -933,6 +935,8 @@ body.menu-open .drawer__links li:nth-child(7) a { transition-delay: .44s; }
 .backed .plogo:hover { opacity: 1; }
 .backed .plogo--nvidia { --w: 112px; }
 .backed .plogo--eleven { --w: 104px; }
+.backed .plogo--nebius { --w: 96px; }
+.backed .plogo--aws    { --w: 46px; }
 
 .partners { text-align: center; }
 .partners__k {
@@ -955,12 +959,16 @@ body.menu-open .drawer__links li:nth-child(7) a { transition-delay: .44s; }
 .partners__grid li { display: flex; justify-content: center; }
 .partners__grid .plogo--nvidia { --w: clamp(132px, 15vw, 200px); }
 .partners__grid .plogo--eleven { --w: clamp(124px, 14vw, 186px); }
+.partners__grid .plogo--nebius { --w: clamp(118px, 13vw, 172px); }
+.partners__grid .plogo--aws    { --w: clamp(62px, 7vw, 90px); }
 
 @media (max-width: 760px) {
   .backed { gap: 14px; }
   .backed__k { font-size: .55rem; }
   .backed .plogo--nvidia { --w: 92px; }
   .backed .plogo--eleven { --w: 86px; }
+  .backed .plogo--nebius { --w: 78px; }
+  .backed .plogo--aws    { --w: 38px; }
   .partners__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
