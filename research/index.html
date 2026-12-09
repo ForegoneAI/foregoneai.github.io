@@ -147,7 +147,10 @@
        4. Delete the <span class="post__tag">Placeholder</span> line and the
           "post--draft" class once the entry is real.
 
-     Point the card's href at the article page when you have one.
+     Once the entry has its own page, make the card an <a class="post" href>
+     instead of an <article> (see the Product Update card). Newest first.
+     Product updates all live on one page, product-updates/, newest first;
+     update that card's date and title when a new release goes up.
      ====================================================================== -->
 <section class="section section--flush-t" id="index">
   <div class="wrap">
@@ -165,6 +168,16 @@
     </div>
 
     <div class="posts" data-rv-stagger="0.05">
+
+      <a class="post" href="product-updates/" data-cat="product" data-rv>
+        <div class="post__meta">
+          <span class="post__cat">Product Update</span>
+          <span class="post__date">December 7, 2026</span>
+        </div>
+        <h3>HANA release notes</h3>
+        <p class="muted">From the HANA 1.0 launch to file editing, deal history, model choice and voice navigation.</p>
+        <span class="post__more">Read release notes <span class="arw" aria-hidden="true">&rarr;</span></span>
+      </a>
 
       <article class="post post--draft" data-cat="build" data-rv>
         <div class="post__meta">
@@ -197,17 +210,6 @@
         <h3>Observation title</h3>
         <p class="muted">One-line summary.</p>
         <span class="post__more">Read observation <span class="arw" aria-hidden="true">&rarr;</span></span>
-      </article>
-
-      <article class="post post--draft" data-cat="product" data-rv>
-        <div class="post__meta">
-          <span class="post__cat">Product Update</span>
-          <span class="post__date">&mdash;</span>
-          <span class="post__tag">Placeholder</span>
-        </div>
-        <h3>Update title</h3>
-        <p class="muted">One-line summary.</p>
-        <span class="post__more">Read update <span class="arw" aria-hidden="true">&rarr;</span></span>
       </article>
 
     </div>

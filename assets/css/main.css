@@ -1521,6 +1521,120 @@ body.menu-open .drawer__links li:nth-child(7) a { transition-delay: .44s; }
 }
 
 /* ==========================================================================
+   Release notes (research/product-updates/)
+   One column of dated entries, newest first, with an "On this page" list
+   that stays beside it on wide screens.
+   ========================================================================== */
+.rn { padding: calc(var(--nav-h) + clamp(48px, 7vw, 96px)) 0 var(--sec-y); }
+
+.rn-head {
+  max-width: 760px;
+  padding-bottom: clamp(32px, 4vw, 48px);
+  margin-bottom: clamp(36px, 5vw, 64px);
+  border-bottom: 1px solid var(--line-soft);
+}
+.rn-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 26px;
+  font-family: var(--f-mono);
+  font-size: .65rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-4);
+}
+.rn-crumbs a { color: var(--ink-3); transition: color .3s var(--e-out); }
+.rn-crumbs a:hover { color: var(--ink); }
+.rn-title { font-size: clamp(2.3rem, 5vw, 4rem); color: var(--ink); margin-bottom: 18px; }
+.rn-updated {
+  margin-top: 18px;
+  font-family: var(--f-mono);
+  font-size: .68rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--ink-4);
+}
+
+.rn-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 760px) minmax(200px, 280px);
+  justify-content: space-between;
+  gap: clamp(40px, 6vw, 96px);
+  align-items: start;
+}
+
+.rn-day + .rn-day {
+  margin-top: clamp(56px, 7vw, 96px);
+  padding-top: clamp(40px, 5vw, 64px);
+  border-top: 1px solid var(--line-soft);
+}
+.rn-date {
+  font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+  color: var(--ink);
+  margin-bottom: clamp(28px, 3vw, 40px);
+}
+.rn-version {
+  font-family: var(--f-mono);
+  font-size: .68rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--glow);
+  margin-bottom: 10px;
+}
+.rn-release h3 {
+  font-size: clamp(1.4rem, 2.2vw, 1.85rem);
+  letter-spacing: -0.028em;
+  line-height: 1.12;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+.rn-release h4 {
+  font-family: var(--f-display);
+  font-size: clamp(1.1rem, 1.5vw, 1.3rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--ink);
+  margin: 2.2em 0 .7em;
+}
+.rn-release p {
+  font-size: clamp(.98rem, 1.1vw, 1.05rem);
+  line-height: 1.7;
+}
+
+.rn-toc {
+  position: sticky;
+  top: calc(var(--nav-h) + 32px);
+  max-height: calc(100vh - var(--nav-h) - 64px);
+  overflow-y: auto;
+  padding-left: 22px;
+  border-left: 1px solid var(--line-soft);
+  font-size: .86rem;
+  line-height: 1.4;
+}
+.rn-toc__label {
+  font-family: var(--f-mono);
+  font-size: .62rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--ink-4);
+  margin-bottom: 14px;
+}
+.rn-toc ul { list-style: none; margin: 0; padding: 0; }
+.rn-toc li + li { margin-top: 9px; }
+.rn-toc > ul > li + li { margin-top: 20px; }
+.rn-toc ul ul { margin-top: 10px; padding-left: 12px; }
+.rn-toc a { color: var(--ink-3); transition: color .3s var(--e-out); }
+.rn-toc a:hover { color: var(--ink); }
+.rn-toc .rn-toc__date { color: var(--ink); font-weight: 500; }
+
+@media (max-width: 1000px) {
+  .rn-layout { grid-template-columns: minmax(0, 1fr); }
+  .rn-toc { display: none; }
+}
+
+/* ==========================================================================
    Callout / quote band
    ========================================================================== */
 .band {
