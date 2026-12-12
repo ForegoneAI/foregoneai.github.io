@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Research &amp; Insights — ForegoneAI</title>
-<meta name="description" content="The latest updates and release notes for HANA, ForegoneAI's intelligence platform for private markets.">
+<meta name="description" content="Selected research, product progress and operating insights from ForegoneAI: build notes, research, field intelligence and product updates.">
 <meta name="theme-color" content="#08070A">
 <meta property="og:title" content="Research &amp; Insights — ForegoneAI">
-<meta property="og:description" content="The latest updates and release notes for HANA.">
+<meta property="og:description" content="Selected research, product progress and operating insights.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="../assets/img/hero-sphere-poster.webp">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="../assets/css/main.css?v=2026-12-09.2">
+<link rel="stylesheet" href="../assets/css/main.css?v=2026-12-12">
 </head>
 <body>
 <div class="bg-grid" aria-hidden="true"></div>
@@ -87,7 +87,7 @@
           Selected research, product progress and operating insights.
         </p>
         <div class="btn-row" data-rv data-rv-delay="0.6">
-          <a class="btn btn--primary btn--lg" href="#updates">View Latest Research <span class="arw" aria-hidden="true">&rarr;</span></a>
+          <a class="btn btn--primary btn--lg" href="#index">View Latest Research <span class="arw" aria-hidden="true">&rarr;</span></a>
           <a class="btn btn--lg" href="https://hanasi.io/">Follow HANA&rsquo;s Development <span class="arw" aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
@@ -95,134 +95,163 @@
   </div>
 </section>
 
-<!-- ======================================================================
-     HANA release notes
-     ----------------------------------------------------------------------
-     TO PUBLISH A NEW UPDATE: add a new <section class="rn-day"> at the TOP of
-     .rn-body (newest first), give it an id like "2026-12-01", and add a
-     matching group at the top of the "On this page" list in .rn-toc. Each
-     feature inside gets an <h3 id="..."> and a matching link in that list.
-     Then change the "Updated" date in the header.
-
-     For now this page is the hero plus these notes. The rest of the earlier
-     layout (four streams, filterable index, areas of interest) is in git:
-     site/research/index.html at commit f5843b4.
-     ====================================================================== -->
-<section class="rn">
+<section class="section">
   <div class="wrap">
+    <p class="eyebrow eyebrow--dot" data-rv>What This Is</p>
+    <h2 class="statement" data-rv>
+      What we study,<br>build and <em>learn</em>.
+    </h2>
+  </div>
+</section>
 
-    <header class="rn-head" id="updates">
-      <p class="eyebrow eyebrow--dot">Product Updates</p>
-      <h1 class="rn-title">HANA product updates</h1>
-      <p class="lede">The latest updates and release notes for HANA.</p>
-      <p class="rn-updated">Updated <time datetime="2026-12-07">December 7, 2026</time></p>
-    </header>
-
-    <div class="rn-layout">
-
-      <div class="rn-body">
-
-        <section class="rn-day" id="2026-12-07" aria-labelledby="d-2026-12-07">
-          <h2 class="rn-date" id="d-2026-12-07"><time datetime="2026-12-07">December 7, 2026</time></h2>
-
-          <article class="rn-release">
-            <h3 id="models-and-voice">Choose a model and navigate by voice</h3>
-            <p>The chat model picker groups Claude and GPT options by provider, remembers your selection for each chat, and saves your default for future conversations. Unavailable options show a reason. Voice commands cover opening, finding, organizing, and saving chats, as well as choosing a model.</p>
-          </article>
-        </section>
-
-        <section class="rn-day" id="2026-12-03" aria-labelledby="d-2026-12-03">
-          <h2 class="rn-date" id="d-2026-12-03"><time datetime="2026-12-03">December 3, 2026</time></h2>
-
-          <article class="rn-release">
-            <h3 id="read-aloud">Read-aloud improvements and other changes</h3>
-            <p>Read-aloud handles financial terms, dollar amounts, and measurements more naturally, and stops when you leave the page. Location is requested only when a question needs it. The standalone <strong>Think deeper</strong> control has been removed.</p>
-          </article>
-        </section>
-
-        <section class="rn-day" id="2026-11-30" aria-labelledby="d-2026-11-30">
-          <h2 class="rn-date" id="d-2026-11-30"><time datetime="2026-11-30">November 30, 2026</time></h2>
-
-          <article class="rn-release">
-            <h3 id="deal-history">Pick up where the deal conversation left off</h3>
-            <p>Questions and answers are saved with the deal and copied to <strong>Deal History</strong> in the Vault, where the deal file appears beside its conversation. Reopening a deal from history starts a spoken recap. The <strong>Deals</strong> link takes you directly to your latest deal. Files held for recent chats remain in the browser between visits and clear when you sign out.</p>
-          </article>
-        </section>
-
-        <section class="rn-day" id="2026-11-23" aria-labelledby="d-2026-11-23">
-          <h2 class="rn-date" id="d-2026-11-23"><time datetime="2026-11-23">November 23, 2026</time></h2>
-
-          <article class="rn-release">
-            <h3 id="file-editing">Edit Excel files and PDFs in chat</h3>
-            <p>The build includes file editing directly in a conversation. For Excel, HANA preserves formulas, recalculates the workbook, and flags implausible figures. PDF edits include reordering or rotating pages, adding pages, highlighting passages, and replacing or blacking out text. The edit card brings the download, warnings, and <strong>Run as a deal and screen it</strong> action together.</p>
-          </article>
-        </section>
-
-        <section class="rn-day" id="2026-11-16" aria-labelledby="d-2026-11-16">
-          <h2 class="rn-date" id="d-2026-11-16"><time datetime="2026-11-16">November 16, 2026</time></h2>
-
-          <article class="rn-release">
-            <p class="rn-version">HANA 1.0</p>
-            <h3 id="hana-1-0">From deal files to underwriting</h3>
-            <p>HANA 1.0 brings deal intake, screening, and underwriting into one workspace. Start with a PDF or Excel package, trace an extracted figure back to its source, screen the deal against investment criteria, and compare purchase prices under three underwriting scenarios.</p>
-
-            <h4 id="chat-into-a-deal">Turn a chat into a deal</h4>
-            <p>Attach your files and select <strong>Run as a deal</strong>, or say &ldquo;run this as a deal.&rdquo; If the package appears to contain multiple opportunities, HANA asks whether to create a separate deal for each or read the files together. Adding documents to an existing deal creates a new deal from the full package and preserves the original.</p>
-
-            <h4 id="evidence">See the evidence behind each figure</h4>
-            <p>HANA checks extracted values against quoted passages in the source files. In Excel, selecting a cited cell opens the correct sheet and scrolls to the figure. The reader recognizes section headings, gives visible rows priority over hidden ones, and reads currency from cell formatting.</p>
-            <p>Each field shows what the documents support. A projected rent can stay visible as <strong>Uncertain</strong>. Two different purchase prices are marked <strong>Conflicting</strong> for review. A proposed figure whose quotation fails verification is <strong>Withheld</strong>, with the reason shown. Fields can also be marked <strong>Supported</strong>, <strong>Missing</strong>, or <strong>Not applicable</strong>. Verified findings that fall outside the standard deal fields appear alongside them.</p>
-
-            <h4 id="mandates">Screen a deal against multiple mandates</h4>
-            <p>Teams can adopt a firm&rsquo;s published investment criteria, write their own mandate in plain language, or use a mandate informed by research into the deal&rsquo;s market. HANA checks the deal against every mandate and ranks the results by fit. Context from the deal conversation carries into screening and the summary.</p>
-
-            <h4 id="scenarios">Compare purchase prices across three scenarios</h4>
-            <p>The underwriting workspace includes <strong>Best Return</strong>, <strong>Balanced</strong>, and <strong>Safest</strong> assumption sets. Each calculates a purchase price for a target internal rate of return while applying a minimum debt service coverage ratio. Missing inputs can be estimated. HANA selects a scenario and draws the figures in its explanation from that set. A single loan control lets you compare interest-only financing with an amortizing loan and see the effect in the sidebar.</p>
-          </article>
-        </section>
-
+<!-- ======================================================================
+     The four streams — one line each
+     ====================================================================== -->
+<section class="section section--flush-t">
+  <div class="wrap">
+    <div class="grid g2 grid--hair" data-rv-stagger="0.06">
+      <div class="card" data-rv>
+        <span class="card__idx">Stream 01</span>
+        <h3 class="d4">HANA Build Notes</h3>
+        <p class="muted">A specific problem, the approach tested, what it revealed.</p>
       </div>
+      <div class="card" data-rv>
+        <span class="card__idx">Stream 02</span>
+        <h3 class="d4">Research</h3>
+        <p class="muted">The technical questions behind the systems we build.</p>
+      </div>
+      <div class="card" data-rv>
+        <span class="card__idx">Stream 03</span>
+        <h3 class="d4">Field Intelligence</h3>
+        <p class="muted">Structural problems seen in private markets and institutional operations.</p>
+      </div>
+      <div class="card" data-rv>
+        <span class="card__idx">Stream 04</span>
+        <h3 class="d4">Product Updates</h3>
+        <p class="muted">Capabilities, milestones, pilots and releases across HANA.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-      <aside class="rn-toc" aria-label="On this page">
-        <p class="rn-toc__label">On this page</p>
-        <ul>
-          <li>
-            <a class="rn-toc__date" href="#2026-12-07">December 7, 2026</a>
-            <ul>
-              <li><a href="#models-and-voice">Choose a model and navigate by voice</a></li>
-            </ul>
-          </li>
-          <li>
-            <a class="rn-toc__date" href="#2026-12-03">December 3, 2026</a>
-            <ul>
-              <li><a href="#read-aloud">Read-aloud improvements and other changes</a></li>
-            </ul>
-          </li>
-          <li>
-            <a class="rn-toc__date" href="#2026-11-30">November 30, 2026</a>
-            <ul>
-              <li><a href="#deal-history">Pick up where the deal conversation left off</a></li>
-            </ul>
-          </li>
-          <li>
-            <a class="rn-toc__date" href="#2026-11-23">November 23, 2026</a>
-            <ul>
-              <li><a href="#file-editing">Edit Excel files and PDFs in chat</a></li>
-            </ul>
-          </li>
-          <li>
-            <a class="rn-toc__date" href="#2026-11-16">November 16, 2026</a>
-            <ul>
-              <li><a href="#hana-1-0">HANA 1.0: From deal files to underwriting</a></li>
-              <li><a href="#chat-into-a-deal">Turn a chat into a deal</a></li>
-              <li><a href="#evidence">See the evidence behind each figure</a></li>
-              <li><a href="#mandates">Screen a deal against multiple mandates</a></li>
-              <li><a href="#scenarios">Compare purchase prices across three scenarios</a></li>
-            </ul>
-          </li>
-        </ul>
-      </aside>
+<!-- ======================================================================
+     Insights index
+     ----------------------------------------------------------------------
+     TO PUBLISH A NEW ENTRY: copy one <article class="post"> block below and
+     edit it. Four things to set:
 
+       1. data-cat  — one of: build | research | field | product
+                      (this is what the filter buttons match on)
+       2. .post__cat    — the label shown on the card
+       3. .post__date   — publication date
+       4. Delete the <span class="post__tag">Placeholder</span> line and the
+          "post--draft" class once the entry is real.
+
+     Once the entry has its own page, make the card an <a class="post" href>
+     instead of an <article> (see the Product Update card). Newest first.
+     Product updates all live on one page, product-updates/, newest first;
+     update that card's date and title when a new release goes up.
+     ====================================================================== -->
+<section class="section section--flush-t" id="index">
+  <div class="wrap">
+    <div class="sec-head mb-l">
+      <p class="eyebrow eyebrow--dot" data-rv>The Index</p>
+      <h2 class="d2" data-rv>Notes, research<br>and updates.</h2>
+    </div>
+
+    <div class="filters" data-rv role="group" aria-label="Filter entries by stream">
+      <button class="filter is-on" data-filter="all" type="button">All</button>
+      <button class="filter" data-filter="build" type="button">Build Notes</button>
+      <button class="filter" data-filter="research" type="button">Research</button>
+      <button class="filter" data-filter="field" type="button">Field Intelligence</button>
+      <button class="filter" data-filter="product" type="button">Product Updates</button>
+    </div>
+
+    <div class="posts" data-rv-stagger="0.05">
+
+      <a class="post" href="product-updates/" data-cat="product" data-rv>
+        <div class="post__meta">
+          <span class="post__cat">Product Update</span>
+          <span class="post__date">December 7, 2026</span>
+        </div>
+        <h3>HANA release notes</h3>
+        <p class="muted">From the HANA 1.0 launch to file editing, deal history, model choice and voice navigation.</p>
+        <span class="post__more">Read release notes <span class="arw" aria-hidden="true">&rarr;</span></span>
+      </a>
+
+      <article class="post post--draft" data-cat="build" data-rv>
+        <div class="post__meta">
+          <span class="post__cat">Build Note</span>
+          <span class="post__date">&mdash;</span>
+          <span class="post__tag">Placeholder</span>
+        </div>
+        <h3>Note title</h3>
+        <p class="muted">One-line summary.</p>
+        <span class="post__more">Read note <span class="arw" aria-hidden="true">&rarr;</span></span>
+      </article>
+
+      <article class="post post--draft" data-cat="research" data-rv>
+        <div class="post__meta">
+          <span class="post__cat">Research</span>
+          <span class="post__date">&mdash;</span>
+          <span class="post__tag">Placeholder</span>
+        </div>
+        <h3>Research title</h3>
+        <p class="muted">One-line summary.</p>
+        <span class="post__more">Read paper <span class="arw" aria-hidden="true">&rarr;</span></span>
+      </article>
+
+      <article class="post post--draft" data-cat="field" data-rv>
+        <div class="post__meta">
+          <span class="post__cat">Field Intelligence</span>
+          <span class="post__date">&mdash;</span>
+          <span class="post__tag">Placeholder</span>
+        </div>
+        <h3>Observation title</h3>
+        <p class="muted">One-line summary.</p>
+        <span class="post__more">Read observation <span class="arw" aria-hidden="true">&rarr;</span></span>
+      </article>
+
+    </div>
+
+    <p class="post__empty" data-empty hidden>No entries in this stream yet.</p>
+  </div>
+</section>
+
+<!-- ======================================================================
+     Current areas of interest
+     ====================================================================== -->
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head mb-l">
+      <p class="eyebrow eyebrow--dot" data-rv>Current Areas of Interest</p>
+      <h2 class="d2" data-rv>The questions behind<br>the work.</h2>
+    </div>
+    <ul class="ticks ticks--2" data-rv>
+      <li>Domain-specific intelligence</li>
+      <li>Institutional memory</li>
+      <li>Relationship intelligence</li>
+      <li>Decision systems</li>
+      <li>Model evaluation</li>
+      <li>Human oversight</li>
+      <li>Multi-agent coordination</li>
+      <li>Quantitative research</li>
+      <li>Intelligent workflows</li>
+      <li>AI security and governance</li>
+    </ul>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="cta__glow" aria-hidden="true"></div>
+  <canvas class="cta__field" data-field aria-hidden="true"></canvas>
+  <div class="wrap wrap--narrow">
+    <p class="eyebrow eyebrow--dot" data-rv style="justify-content:center">Follow the Work</p>
+    <h2 class="d2" data-rv>Built in the open,<br>where it can be.</h2>
+    <p class="lede mt-m" data-rv data-rv-delay="0.1">Research collaboration, partnerships or technical discussion.</p>
+    <div class="btn-row" data-rv data-rv-delay="0.18">
+      <a class="btn btn--primary btn--lg" href="../contact/">Contact ForegoneAI <span class="arw" aria-hidden="true">&rarr;</span></a>
+      <a class="btn btn--lg" href="https://hanasi.io/">Follow HANA&rsquo;s Development <span class="arw" aria-hidden="true">&rarr;</span></a>
     </div>
   </div>
 </section>
@@ -285,6 +314,6 @@
 </footer>
 
 <script src="../assets/js/vendor/three.min.js" defer></script>
-<script src="../assets/js/main.js?v=2026-12-09.2" defer></script>
+<script src="../assets/js/main.js?v=2026-12-12" defer></script>
 </body>
 </html>

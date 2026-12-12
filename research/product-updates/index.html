@@ -2,13 +2,341 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Research &amp; Insights — ForegoneAI</title>
-<meta name="robots" content="noindex">
-<link rel="canonical" href="../">
-<meta http-equiv="refresh" content="0; url=../">
-<script>location.replace("../" + location.hash);</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HANA Product Updates — ForegoneAI</title>
+<meta name="description" content="Release notes for HANA, ForegoneAI's intelligence platform for private markets: deals, underwriting, files, chat and voice.">
+<meta name="theme-color" content="#08070A">
+<meta property="og:title" content="HANA Product Updates — ForegoneAI">
+<meta property="og:description" content="The latest updates and release notes for HANA.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="../../assets/img/hero-sphere-poster.webp">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/Onest-Variable.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="../../assets/fonts/Parkinsans-Variable.woff" as="font" type="font/woff" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../assets/css/main.css?v=2026-12-12">
 </head>
 <body>
-<p>HANA product updates are now on <a href="../">Research &amp; Insights</a>.</p>
+<div class="bg-grid" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="../../" aria-label="ForegoneAI &mdash; home">
+      <svg class="brand__mark" viewBox="0 0 48 48" fill="none" stroke="currentColor"
+           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="24" cy="24" r="21" stroke-width="1.61"/>
+        <path d="M23.72 9.80C22.02 19.19 20.69 27.28 20.68 37.33" stroke-width="1.39"/>
+        <path d="M20.73 34.92C21.53 28.75 25.81 25.98 29.28 25.81" stroke-width="1.39"/>
+      </svg>
+      <span>FOREGONE<em>AI</em></span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav__links">
+        <li><a href="https://hanasi.io/">HANA</a></li>
+        <li><a href="../../systems/">Systems</a></li>
+        <li><a href="../">Research &amp; Insights</a></li>
+      </ul>
+    </nav>
+    <div class="nav__cta">
+      <a class="btn btn--sm" href="../../contact/">Contact <span class="arw" aria-hidden="true">&rarr;</span></a>
+      <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <ul class="drawer__links">
+      <li><a href="../../"><i>01</i> Home</a></li>
+      <li><a href="https://hanasi.io/"><i>02</i> HANA</a></li>
+      <li><a href="../../systems/"><i>03</i> Systems</a></li>
+      <li><a href="../"><i>04</i> Research &amp; Insights</a></li>
+      <li><a href="../../contact/"><i>05</i> Contact</a></li>
+    </ul>
+  </nav>
+  <div class="drawer__foot">
+    <span>Human conviction. Machine intelligence.</span>
+    <a href="../../contact/" class="tlink">Start a conversation <span class="arw">&rarr;</span></a>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ======================================================================
+     HANA release notes
+     ----------------------------------------------------------------------
+     One <article class="rl-item"> per update, newest first. TO ADD ONE:
+     copy an article to the top of .rl-list and set
+
+       id         — short and unique; Share links to it (#id)
+       data-tag   — one of: release | deals | underwriting | files | voice
+                    (what the tabs filter on; .rl-tag is the label shown)
+       <time>     — the date, in both datetime="" and the text
+       .rl-badge  — Launch | New | Improved
+
+     then the title and text. Long text folds behind "Show more" by itself.
+     Change "Updated" in the header, and the date on the Product Update card
+     in ../index.html.
+     ====================================================================== -->
+<section class="rl">
+  <div class="wrap">
+
+    <header class="rl-head">
+      <nav class="rl-crumbs" aria-label="Breadcrumb">
+        <a href="../">Research &amp; Insights</a>
+        <span aria-hidden="true">/</span>
+        <span>Product Updates</span>
+      </nav>
+      <h1 class="rl-title">HANA product updates</h1>
+      <p class="rl-updated">Updated <time datetime="2026-12-07">December 7, 2026</time></p>
+    </header>
+
+    <div class="rl-bar">
+      <div class="rl-tabs" role="group" aria-label="Filter updates by area">
+        <button class="filter is-on" type="button" data-tag="all" aria-pressed="true">All</button>
+        <button class="filter" type="button" data-tag="release" aria-pressed="false">Releases</button>
+        <button class="filter" type="button" data-tag="deals" aria-pressed="false">Deals</button>
+        <button class="filter" type="button" data-tag="underwriting" aria-pressed="false">Underwriting</button>
+        <button class="filter" type="button" data-tag="files" aria-pressed="false">Files</button>
+        <button class="filter" type="button" data-tag="voice" aria-pressed="false">Chat &amp; Voice</button>
+      </div>
+      <div class="rl-tools">
+        <button class="rl-sort" type="button" aria-label="Sort: newest first">Newest first <span aria-hidden="true">&#8595;</span></button>
+        <label class="rl-search">
+          <span class="sr-only">Search updates</span>
+          <input type="search" placeholder="Search" autocomplete="off">
+        </label>
+      </div>
+    </div>
+
+    <div class="rl-list">
+
+      <article class="rl-item" id="models-and-voice" data-tag="voice">
+        <div class="rl-meta">
+          <span class="rl-tag">Chat &amp; Voice</span>
+          <time datetime="2026-12-07">Dec 7, 2026</time>
+          <span class="rl-badge">New</span>
+          <button class="rl-share" type="button">Share</button>
+        </div>
+        <div class="rl-main">
+          <h2>Choose a model and navigate by voice</h2>
+          <div class="rl-body">
+            <p>The chat model picker groups Claude and GPT options by provider, remembers your selection for each chat, and saves your default for future conversations. Unavailable options show a reason. Voice commands cover opening, finding, organizing, and saving chats, as well as choosing a model.</p>
+          </div>
+          <button class="rl-more" type="button" hidden>Show more</button>
+        </div>
+        <div class="rl-links"><a class="tlink" href="https://hanasi.io/">About HANA <span class="arw" aria-hidden="true">&rarr;</span></a></div>
+      </article>
+
+      <article class="rl-item" id="read-aloud" data-tag="voice">
+        <div class="rl-meta">
+          <span class="rl-tag">Chat &amp; Voice</span>
+          <time datetime="2026-12-03">Dec 3, 2026</time>
+          <span class="rl-badge">Improved</span>
+          <button class="rl-share" type="button">Share</button>
+        </div>
+        <div class="rl-main">
+          <h2>Read-aloud improvements and other changes</h2>
+          <div class="rl-body">
+            <p>Read-aloud handles financial terms, dollar amounts, and measurements more naturally, and stops when you leave the page. Location is requested only when a question needs it. The standalone <strong>Think deeper</strong> control has been removed.</p>
+          </div>
+          <button class="rl-more" type="button" hidden>Show more</button>
+        </div>
+        <div class="rl-links"><a class="tlink" href="https://hanasi.io/">About HANA <span class="arw" aria-hidden="true">&rarr;</span></a></div>
+      </article>
+
+      <article class="rl-item" id="deal-history" data-tag="deals">
+        <div class="rl-meta">
+          <span class="rl-tag">Deals</span>
+          <time datetime="2026-11-30">Nov 30, 2026</time>
+          <span class="rl-badge">New</span>
+          <button class="rl-share" type="button">Share</button>
+        </div>
+        <div class="rl-main">
+          <h2>Pick up where the deal conversation left off</h2>
+          <div class="rl-body">
+            <p>Questions and answers are saved with the deal and copied to <strong>Deal History</strong> in the Vault, where the deal file appears beside its conversation. Reopening a deal from history starts a spoken recap. The <strong>Deals</strong> link takes you directly to your latest deal. Files held for recent chats remain in the browser between visits and clear when you sign out.</p>
+          </div>
+          <button class="rl-more" type="button" hidden>Show more</button>
+        </div>
+        <div class="rl-links"><a class="tlink" href="https://hanasi.io/">About HANA <span class="arw" aria-hidden="true">&rarr;</span></a></div>
+      </article>
+
+      <article class="rl-item" id="file-editing" data-tag="files">
+        <div class="rl-meta">
+          <span class="rl-tag">Files</span>
+          <time datetime="2026-11-23">Nov 23, 2026</time>
+          <span class="rl-badge">New</span>
+          <button class="rl-share" type="button">Share</button>
+        </div>
+        <div class="rl-main">
+          <h2>Edit Excel files and PDFs in chat</h2>
+          <div class="rl-body">
+            <p>The build includes file editing directly in a conversation. For Excel, HANA preserves formulas, recalculates the workbook, and flags implausible figures. PDF edits include reordering or rotating pages, adding pages, highlighting passages, and replacing or blacking out text. The edit card brings the download, warnings, and <strong>Run as a deal and screen it</strong> action together.</p>
+          </div>
+          <button class="rl-more" type="button" hidden>Show more</button>
+        </div>
+        <div class="rl-links"><a class="tlink" href="https://hanasi.io/">About HANA <span class="arw" aria-hidden="true">&rarr;</span></a></div>
+      </article>
+
+      <article class="rl-item" id="hana-1-0" data-tag="release">
+        <div class="rl-meta">
+          <span class="rl-tag">Releases</span>
+          <time datetime="2026-11-16">Nov 16, 2026</time>
+          <span class="rl-badge rl-badge--launch">Launch</span>
+          <button class="rl-share" type="button">Share</button>
+        </div>
+        <div class="rl-main">
+          <h2>HANA 1.0: From deal files to underwriting</h2>
+          <div class="rl-body">
+            <p>HANA 1.0 brings deal intake, screening, and underwriting into one workspace. Start with a PDF or Excel package, trace an extracted figure back to its source, screen the deal against investment criteria, and compare purchase prices under three underwriting scenarios.</p>
+          </div>
+          <button class="rl-more" type="button" hidden>Show more</button>
+        </div>
+        <div class="rl-links"><a class="tlink" href="https://hanasi.io/">About HANA <span class="arw" aria-hidden="true">&rarr;</span></a></div>
+      </article>
+
+      <article class="rl-item" id="chat-into-a-deal" data-tag="deals">
+        <div class="rl-meta">
+          <span class="rl-tag">Deals</span>
+          <time datetime="2026-11-16">Nov 16, 2026</time>
+          <span class="rl-badge">New</span>
+          <button class="rl-share" type="button">Share</button>
+        </div>
+        <div class="rl-main">
+          <h2>Turn a chat into a deal</h2>
+          <div class="rl-body">
+            <p>Attach your files and select <strong>Run as a deal</strong>, or say &ldquo;run this as a deal.&rdquo; If the package appears to contain multiple opportunities, HANA asks whether to create a separate deal for each or read the files together. Adding documents to an existing deal creates a new deal from the full package and preserves the original.</p>
+          </div>
+          <button class="rl-more" type="button" hidden>Show more</button>
+        </div>
+        <div class="rl-links"><a class="tlink" href="https://hanasi.io/">About HANA <span class="arw" aria-hidden="true">&rarr;</span></a></div>
+      </article>
+
+      <article class="rl-item" id="evidence" data-tag="deals">
+        <div class="rl-meta">
+          <span class="rl-tag">Deals</span>
+          <time datetime="2026-11-16">Nov 16, 2026</time>
+          <span class="rl-badge">New</span>
+          <button class="rl-share" type="button">Share</button>
+        </div>
+        <div class="rl-main">
+          <h2>See the evidence behind each figure</h2>
+          <div class="rl-body">
+            <p>HANA checks extracted values against quoted passages in the source files. In Excel, selecting a cited cell opens the correct sheet and scrolls to the figure. The reader recognizes section headings, gives visible rows priority over hidden ones, and reads currency from cell formatting.</p>
+            <p>Each field shows what the documents support. A projected rent can stay visible as <strong>Uncertain</strong>. Two different purchase prices are marked <strong>Conflicting</strong> for review. A proposed figure whose quotation fails verification is <strong>Withheld</strong>, with the reason shown. Fields can also be marked <strong>Supported</strong>, <strong>Missing</strong>, or <strong>Not applicable</strong>. Verified findings that fall outside the standard deal fields appear alongside them.</p>
+          </div>
+          <button class="rl-more" type="button" hidden>Show more</button>
+        </div>
+        <div class="rl-links"><a class="tlink" href="https://hanasi.io/">About HANA <span class="arw" aria-hidden="true">&rarr;</span></a></div>
+      </article>
+
+      <article class="rl-item" id="mandates" data-tag="underwriting">
+        <div class="rl-meta">
+          <span class="rl-tag">Underwriting</span>
+          <time datetime="2026-11-16">Nov 16, 2026</time>
+          <span class="rl-badge">New</span>
+          <button class="rl-share" type="button">Share</button>
+        </div>
+        <div class="rl-main">
+          <h2>Screen a deal against multiple mandates</h2>
+          <div class="rl-body">
+            <p>Teams can adopt a firm&rsquo;s published investment criteria, write their own mandate in plain language, or use a mandate informed by research into the deal&rsquo;s market. HANA checks the deal against every mandate and ranks the results by fit. Context from the deal conversation carries into screening and the summary.</p>
+          </div>
+          <button class="rl-more" type="button" hidden>Show more</button>
+        </div>
+        <div class="rl-links"><a class="tlink" href="https://hanasi.io/">About HANA <span class="arw" aria-hidden="true">&rarr;</span></a></div>
+      </article>
+
+      <article class="rl-item" id="scenarios" data-tag="underwriting">
+        <div class="rl-meta">
+          <span class="rl-tag">Underwriting</span>
+          <time datetime="2026-11-16">Nov 16, 2026</time>
+          <span class="rl-badge">New</span>
+          <button class="rl-share" type="button">Share</button>
+        </div>
+        <div class="rl-main">
+          <h2>Compare purchase prices across three scenarios</h2>
+          <div class="rl-body">
+            <p>The underwriting workspace includes <strong>Best Return</strong>, <strong>Balanced</strong>, and <strong>Safest</strong> assumption sets. Each calculates a purchase price for a target internal rate of return while applying a minimum debt service coverage ratio. Missing inputs can be estimated. HANA selects a scenario and draws the figures in its explanation from that set. A single loan control lets you compare interest-only financing with an amortizing loan and see the effect in the sidebar.</p>
+          </div>
+          <button class="rl-more" type="button" hidden>Show more</button>
+        </div>
+        <div class="rl-links"><a class="tlink" href="https://hanasi.io/">About HANA <span class="arw" aria-hidden="true">&rarr;</span></a></div>
+      </article>
+
+    </div>
+
+    <p class="post__empty rl-empty" hidden>No updates match.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <a class="brand" href="../../">
+          <svg class="brand__mark" viewBox="0 0 48 48" fill="none" stroke="currentColor"
+               stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="24" cy="24" r="21" stroke-width="1.61"/>
+            <path d="M23.72 9.80C22.02 19.19 20.69 27.28 20.68 37.33" stroke-width="1.39"/>
+            <path d="M20.73 34.92C21.53 28.75 25.81 25.98 29.28 25.81" stroke-width="1.39"/>
+          </svg>
+          <span>FOREGONE<em>AI</em></span>
+        </a>
+        <p class="foot__tag">Human conviction.<br><em>Machine intelligence.</em></p>
+      </div>
+      <div>
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="https://hanasi.io/">HANA</a></li>
+          <li><a href="../../systems/#h9n">H9N &mdash; Private Markets</a></li>
+          <li><a href="../../systems/#h1s">H1S &mdash; Markets &amp; Trading</a></li>
+          <li><a href="../../systems/#h5b">H5B &mdash; Business Development</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Research</h4>
+        <ul>
+          <li><a href="../">Research &amp; Insights</a></li>
+          <li><a href="./">Product Updates</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="../../contact/#partnership">Institutional Partnerships</a></li>
+          <li><a href="../../contact/">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot__bar">
+      <span>&copy; <span data-year>2026</span> ForegoneAI. All rights reserved.</span>
+      <span>Built from inside the work.</span>
+    </div>
+    <svg class="foot__word" viewBox="0 0 918 112" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <defs>
+        <linearGradient id="footWordFade" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#EDE8E1" stop-opacity=".13"/>
+          <stop offset=".62" stop-color="#FFFFFF" stop-opacity=".07"/>
+          <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <text x="459" y="105" text-anchor="middle" textLength="918" lengthAdjust="spacing">FOREGONEAI</text>
+    </svg>
+  </div>
+</footer>
+
+<script src="../../assets/js/main.js?v=2026-12-12" defer></script>
 </body>
 </html>
