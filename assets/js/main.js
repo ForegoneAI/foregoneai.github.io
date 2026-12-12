@@ -82,7 +82,8 @@
         .pop();
       return KEYS.indexOf(seg) >= 0 ? seg : "home";
     };
-    const page = keyOf(location.pathname);
+    // a page deeper in a section (research/notes/…) belongs to that section
+    const page = String(location.pathname).split("/").find((s) => KEYS.indexOf(s) >= 0) || keyOf(location.pathname);
     $$(".nav__links a, .drawer__links a").forEach((a) => {
       const href = a.getAttribute("href");
       if (/^[a-z]+:/i.test(href)) return; // external (e.g. hanasi.io)

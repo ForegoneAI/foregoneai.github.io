@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="../assets/css/main.css?v=2026-12-12">
+<link rel="stylesheet" href="../assets/css/main.css?v=2026-12-12.2">
 </head>
 <body>
 <div class="bg-grid" aria-hidden="true"></div>
@@ -152,7 +152,9 @@
                           Intelligence or Product Update
        4. .post__date   — the date, shown and in datetime="YYYY-MM-DD"
        5. .post__tag    — the area, e.g. Deals (delete the line if none)
-       6. the title (h3) and the full text, one <p> per paragraph
+       6. the title (h3), a one-sentence summary, and the Read more link
+          to the entry's own page under notes/ (copy a folder there:
+          the full text goes on that page)
 
      A tab with no rows says "No entries in this stream yet."
      ====================================================================== -->
@@ -176,113 +178,103 @@
       <div class="posts" data-rv-stagger="0.05">
 
         <article class="post" id="models-and-voice" data-cat="build" data-rv>
-          <div class="post__meta">
-            <span class="post__cat">Build Note</span>
-            <time class="post__date" datetime="2026-12-07">Dec 7, 2026</time>
-            <span class="post__tag">Chat &amp; Voice</span>
-          </div>
-          <h3>Choose a model and navigate by voice</h3>
-          <div class="post__body">
-            <p>The chat model picker groups Claude and GPT options by provider, remembers your selection for each chat, and saves your default for future conversations. Unavailable options show a reason. Voice commands cover opening, finding, organizing, and saving chats, as well as choosing a model.</p>
-          </div>
-        </article>
+        <div class="post__meta">
+          <span class="post__cat">Build Note</span>
+          <time class="post__date" datetime="2026-12-07">Dec 7, 2026</time>
+          <span class="post__tag">Chat &amp; Voice</span>
+        </div>
+        <h3><a href="notes/model-choice-and-voice/">Introducing model choice and voice navigation</a></h3>
+        <p class="muted">Pick the model behind each chat, and open, find and save chats by voice.</p>
+        <a class="post__more" href="notes/model-choice-and-voice/">Read more <span class="arw" aria-hidden="true">&rarr;</span></a>
+      </article>
 
         <article class="post" id="read-aloud" data-cat="build" data-rv>
-          <div class="post__meta">
-            <span class="post__cat">Build Note</span>
-            <time class="post__date" datetime="2026-12-03">Dec 3, 2026</time>
-            <span class="post__tag">Chat &amp; Voice</span>
-          </div>
-          <h3>Read-aloud improvements and other changes</h3>
-          <div class="post__body">
-            <p>Read-aloud handles financial terms, dollar amounts, and measurements more naturally, and stops when you leave the page. Location is requested only when a question needs it. The standalone <strong>Think deeper</strong> control has been removed.</p>
-          </div>
-        </article>
+        <div class="post__meta">
+          <span class="post__cat">Build Note</span>
+          <time class="post__date" datetime="2026-12-03">Dec 3, 2026</time>
+          <span class="post__tag">Chat &amp; Voice</span>
+        </div>
+        <h3><a href="notes/read-aloud-numbers/">Read-aloud that handles the numbers</a></h3>
+        <p class="muted">Financial terms, dollar amounts and measurements now come through clearly, along with a few smaller changes.</p>
+        <a class="post__more" href="notes/read-aloud-numbers/">Read more <span class="arw" aria-hidden="true">&rarr;</span></a>
+      </article>
 
         <article class="post" id="deal-history" data-cat="build" data-rv>
-          <div class="post__meta">
-            <span class="post__cat">Build Note</span>
-            <time class="post__date" datetime="2026-11-30">Nov 30, 2026</time>
-            <span class="post__tag">Deals</span>
-          </div>
-          <h3>Pick up where the deal conversation left off</h3>
-          <div class="post__body">
-            <p>Questions and answers are saved with the deal and copied to <strong>Deal History</strong> in the Vault, where the deal file appears beside its conversation. Reopening a deal from history starts a spoken recap. The <strong>Deals</strong> link takes you directly to your latest deal. Files held for recent chats remain in the browser between visits and clear when you sign out.</p>
-          </div>
-        </article>
+        <div class="post__meta">
+          <span class="post__cat">Build Note</span>
+          <time class="post__date" datetime="2026-11-30">Nov 30, 2026</time>
+          <span class="post__tag">Deals</span>
+        </div>
+        <h3><a href="notes/deal-history/">Introducing Deal History</a></h3>
+        <p class="muted">Every deal keeps its conversation, so you can reopen it and pick up where you left off.</p>
+        <a class="post__more" href="notes/deal-history/">Read more <span class="arw" aria-hidden="true">&rarr;</span></a>
+      </article>
 
         <article class="post" id="file-editing" data-cat="build" data-rv>
-          <div class="post__meta">
-            <span class="post__cat">Build Note</span>
-            <time class="post__date" datetime="2026-11-23">Nov 23, 2026</time>
-            <span class="post__tag">Files</span>
-          </div>
-          <h3>Edit Excel files and PDFs in chat</h3>
-          <div class="post__body">
-            <p>The build includes file editing directly in a conversation. For Excel, HANA preserves formulas, recalculates the workbook, and flags implausible figures. PDF edits include reordering or rotating pages, adding pages, highlighting passages, and replacing or blacking out text. The edit card brings the download, warnings, and <strong>Run as a deal and screen it</strong> action together.</p>
-          </div>
-        </article>
+        <div class="post__meta">
+          <span class="post__cat">Build Note</span>
+          <time class="post__date" datetime="2026-11-23">Nov 23, 2026</time>
+          <span class="post__tag">Files</span>
+        </div>
+        <h3><a href="notes/editing-excel-and-pdfs/">Edit spreadsheets and PDFs without leaving the chat</a></h3>
+        <p class="muted">Ask for a change to a workbook or a PDF and get the edited file back in the conversation.</p>
+        <a class="post__more" href="notes/editing-excel-and-pdfs/">Read more <span class="arw" aria-hidden="true">&rarr;</span></a>
+      </article>
 
         <article class="post" id="hana-1-0" data-cat="build" data-rv>
-          <div class="post__meta">
-            <span class="post__cat">Build Note</span>
-            <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
-            <span class="post__tag">Releases</span>
-          </div>
-          <h3>HANA 1.0: From deal files to underwriting</h3>
-          <div class="post__body">
-            <p>HANA 1.0 brings deal intake, screening, and underwriting into one workspace. Start with a PDF or Excel package, trace an extracted figure back to its source, screen the deal against investment criteria, and compare purchase prices under three underwriting scenarios.</p>
-          </div>
-        </article>
+        <div class="post__meta">
+          <span class="post__cat">Build Note</span>
+          <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
+          <span class="post__tag">Releases</span>
+        </div>
+        <h3><a href="notes/hana-1-0/">Introducing HANA 1.0</a></h3>
+        <p class="muted">Deal intake, screening and underwriting, brought together in one workspace.</p>
+        <a class="post__more" href="notes/hana-1-0/">Read more <span class="arw" aria-hidden="true">&rarr;</span></a>
+      </article>
 
         <article class="post" id="chat-into-a-deal" data-cat="build" data-rv>
-          <div class="post__meta">
-            <span class="post__cat">Build Note</span>
-            <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
-            <span class="post__tag">Deals</span>
-          </div>
-          <h3>Turn a chat into a deal</h3>
-          <div class="post__body">
-            <p>Attach your files and select <strong>Run as a deal</strong>, or say &ldquo;run this as a deal.&rdquo; If the package appears to contain multiple opportunities, HANA asks whether to create a separate deal for each or read the files together. Adding documents to an existing deal creates a new deal from the full package and preserves the original.</p>
-          </div>
-        </article>
+        <div class="post__meta">
+          <span class="post__cat">Build Note</span>
+          <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
+          <span class="post__tag">Deals</span>
+        </div>
+        <h3><a href="notes/chat-to-deal/">From conversation to deal in one step</a></h3>
+        <p class="muted">Attach a package and ask HANA to run it as a deal.</p>
+        <a class="post__more" href="notes/chat-to-deal/">Read more <span class="arw" aria-hidden="true">&rarr;</span></a>
+      </article>
 
         <article class="post" id="evidence" data-cat="build" data-rv>
-          <div class="post__meta">
-            <span class="post__cat">Build Note</span>
-            <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
-            <span class="post__tag">Deals</span>
-          </div>
-          <h3>See the evidence behind each figure</h3>
-          <div class="post__body">
-            <p>HANA checks extracted values against quoted passages in the source files. In Excel, selecting a cited cell opens the correct sheet and scrolls to the figure. The reader recognizes section headings, gives visible rows priority over hidden ones, and reads currency from cell formatting.</p>
-            <p>Each field shows what the documents support. A projected rent can stay visible as <strong>Uncertain</strong>. Two different purchase prices are marked <strong>Conflicting</strong> for review. A proposed figure whose quotation fails verification is <strong>Withheld</strong>, with the reason shown. Fields can also be marked <strong>Supported</strong>, <strong>Missing</strong>, or <strong>Not applicable</strong>. Verified findings that fall outside the standard deal fields appear alongside them.</p>
-          </div>
-        </article>
+        <div class="post__meta">
+          <span class="post__cat">Build Note</span>
+          <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
+          <span class="post__tag">Deals</span>
+        </div>
+        <h3><a href="notes/evidence-behind-every-figure/">Every figure, traced to its source</a></h3>
+        <p class="muted">HANA checks each extracted value against the documents and shows how well they support it.</p>
+        <a class="post__more" href="notes/evidence-behind-every-figure/">Read more <span class="arw" aria-hidden="true">&rarr;</span></a>
+      </article>
 
         <article class="post" id="mandates" data-cat="build" data-rv>
-          <div class="post__meta">
-            <span class="post__cat">Build Note</span>
-            <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
-            <span class="post__tag">Underwriting</span>
-          </div>
-          <h3>Screen a deal against multiple mandates</h3>
-          <div class="post__body">
-            <p>Teams can adopt a firm&rsquo;s published investment criteria, write their own mandate in plain language, or use a mandate informed by research into the deal&rsquo;s market. HANA checks the deal against every mandate and ranks the results by fit. Context from the deal conversation carries into screening and the summary.</p>
-          </div>
-        </article>
+        <div class="post__meta">
+          <span class="post__cat">Build Note</span>
+          <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
+          <span class="post__tag">Underwriting</span>
+        </div>
+        <h3><a href="notes/multi-mandate-screening/">Introducing multi-mandate screening</a></h3>
+        <p class="muted">Check one deal against several sets of investment criteria and see which fits best.</p>
+        <a class="post__more" href="notes/multi-mandate-screening/">Read more <span class="arw" aria-hidden="true">&rarr;</span></a>
+      </article>
 
         <article class="post" id="scenarios" data-cat="build" data-rv>
-          <div class="post__meta">
-            <span class="post__cat">Build Note</span>
-            <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
-            <span class="post__tag">Underwriting</span>
-          </div>
-          <h3>Compare purchase prices across three scenarios</h3>
-          <div class="post__body">
-            <p>The underwriting workspace includes <strong>Best Return</strong>, <strong>Balanced</strong>, and <strong>Safest</strong> assumption sets. Each calculates a purchase price for a target internal rate of return while applying a minimum debt service coverage ratio. Missing inputs can be estimated. HANA selects a scenario and draws the figures in its explanation from that set. A single loan control lets you compare interest-only financing with an amortizing loan and see the effect in the sidebar.</p>
-          </div>
-        </article>
+        <div class="post__meta">
+          <span class="post__cat">Build Note</span>
+          <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
+          <span class="post__tag">Underwriting</span>
+        </div>
+        <h3><a href="notes/three-scenarios/">Three ways to price a deal</a></h3>
+        <p class="muted">Best Return, Balanced and Safest assumption sets, each solving for a purchase price.</p>
+        <a class="post__more" href="notes/three-scenarios/">Read more <span class="arw" aria-hidden="true">&rarr;</span></a>
+      </article>
 
       </div>
 
@@ -390,6 +382,6 @@
 </footer>
 
 <script src="../assets/js/vendor/three.min.js" defer></script>
-<script src="../assets/js/main.js?v=2026-12-12" defer></script>
+<script src="../assets/js/main.js?v=2026-12-12.2" defer></script>
 </body>
 </html>
