@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Research &amp; Insights — ForegoneAI</title>
-<meta name="description" content="Selected research, product progress and operating insights from ForegoneAI: HANA updates, Noesis updates and research.">
+<meta name="description" content="Selected research, product progress and operating insights from ForegoneAI: build notes, research, field intelligence and product updates.">
 <meta name="theme-color" content="#08070A">
 <meta property="og:title" content="Research &amp; Insights — ForegoneAI">
 <meta property="og:description" content="Selected research, product progress and operating insights.">
@@ -105,28 +105,34 @@
 </section>
 
 <!-- ======================================================================
-     The three streams — one line each, matching the index tabs below
+     The four streams — one line each, matching the index tabs below
      ====================================================================== -->
 <section class="section section--flush-t">
   <div class="wrap">
-    <div class="grid g3 grid--hair" data-rv-stagger="0.06">
-      <a class="card card--link" href="#index" data-show="hana" data-rv>
+    <div class="grid g2 grid--hair" data-rv-stagger="0.06">
+      <a class="card card--link" href="#index" data-show="build" data-rv>
         <span class="card__idx">Stream 01</span>
-        <h3 class="d4">HANA Updates</h3>
-        <p class="muted">Releases, capabilities and build notes from HANA.</p>
-        <span class="card__go">See HANA Updates <span class="arw" aria-hidden="true">&rarr;</span></span>
-      </a>
-      <a class="card card--link" href="#index" data-show="noesis" data-rv>
-        <span class="card__idx">Stream 02</span>
-        <h3 class="d4">Noesis Updates</h3>
-        <p class="muted">Progress, results and releases from Noesis.</p>
-        <span class="card__go">See Noesis Updates <span class="arw" aria-hidden="true">&rarr;</span></span>
+        <h3 class="d4">HANA Build Notes</h3>
+        <p class="muted">A specific problem, the approach tested, what it revealed.</p>
+        <span class="card__go">See Build Notes <span class="arw" aria-hidden="true">&rarr;</span></span>
       </a>
       <a class="card card--link" href="#index" data-show="research" data-rv>
-        <span class="card__idx">Stream 03</span>
+        <span class="card__idx">Stream 02</span>
         <h3 class="d4">Research</h3>
-        <p class="muted">The technical questions behind the systems we build, and what we see in the field.</p>
+        <p class="muted">The technical questions behind the systems we build.</p>
         <span class="card__go">See Research <span class="arw" aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="card card--link" href="#index" data-show="field" data-rv>
+        <span class="card__idx">Stream 03</span>
+        <h3 class="d4">Field Intelligence</h3>
+        <p class="muted">Structural problems seen in private markets and institutional operations.</p>
+        <span class="card__go">See Field Intelligence <span class="arw" aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="card card--link" href="#index" data-show="product" data-rv>
+        <span class="card__idx">Stream 04</span>
+        <h3 class="d4">Product Updates</h3>
+        <p class="muted">Capabilities, milestones, pilots and releases across HANA.</p>
+        <span class="card__go">See Product Updates <span class="arw" aria-hidden="true">&rarr;</span></span>
       </a>
     </div>
   </div>
@@ -140,9 +146,10 @@
 
        1. id            — short and unique, e.g. deal-history (links can
                           point straight at it: /research/#deal-history)
-       2. data-cat      — one of: hana | noesis | research
+       2. data-cat      — one of: build | research | field | product
                           (what the tabs and the stream boxes match on)
-       3. .post__cat    — the stream label: HANA Update, Noesis Update or Research
+       3. .post__cat    — the stream label: Build Note, Research, Field
+                          Intelligence or Product Update
        4. .post__date   — the date, shown and in datetime="YYYY-MM-DD"
        5. .post__tag    — the area, e.g. Deals (delete the line if none)
        6. the title (h3) and the full text, one <p> per paragraph
@@ -158,18 +165,19 @@
 
     <div class="filters" data-rv role="group" aria-label="Filter entries by stream">
       <button class="filter is-on" data-filter="all" type="button">All</button>
-      <button class="filter" data-filter="hana" type="button">HANA Updates</button>
-      <button class="filter" data-filter="noesis" type="button">Noesis Updates</button>
+      <button class="filter" data-filter="build" type="button">Build Notes</button>
       <button class="filter" data-filter="research" type="button">Research</button>
+      <button class="filter" data-filter="field" type="button">Field Intelligence</button>
+      <button class="filter" data-filter="product" type="button">Product Updates</button>
     </div>
 
     <div class="ix-layout">
       <div class="ix-main">
       <div class="posts" data-rv-stagger="0.05">
 
-        <article class="post" id="models-and-voice" data-cat="hana" data-rv>
+        <article class="post" id="models-and-voice" data-cat="product" data-rv>
           <div class="post__meta">
-            <span class="post__cat">HANA Update</span>
+            <span class="post__cat">Product Update</span>
             <time class="post__date" datetime="2026-12-07">Dec 7, 2026</time>
             <span class="post__tag">Chat &amp; Voice</span>
           </div>
@@ -179,9 +187,9 @@
           </div>
         </article>
 
-        <article class="post" id="read-aloud" data-cat="hana" data-rv>
+        <article class="post" id="read-aloud" data-cat="product" data-rv>
           <div class="post__meta">
-            <span class="post__cat">HANA Update</span>
+            <span class="post__cat">Product Update</span>
             <time class="post__date" datetime="2026-12-03">Dec 3, 2026</time>
             <span class="post__tag">Chat &amp; Voice</span>
           </div>
@@ -191,9 +199,9 @@
           </div>
         </article>
 
-        <article class="post" id="deal-history" data-cat="hana" data-rv>
+        <article class="post" id="deal-history" data-cat="product" data-rv>
           <div class="post__meta">
-            <span class="post__cat">HANA Update</span>
+            <span class="post__cat">Product Update</span>
             <time class="post__date" datetime="2026-11-30">Nov 30, 2026</time>
             <span class="post__tag">Deals</span>
           </div>
@@ -203,9 +211,9 @@
           </div>
         </article>
 
-        <article class="post" id="file-editing" data-cat="hana" data-rv>
+        <article class="post" id="file-editing" data-cat="product" data-rv>
           <div class="post__meta">
-            <span class="post__cat">HANA Update</span>
+            <span class="post__cat">Product Update</span>
             <time class="post__date" datetime="2026-11-23">Nov 23, 2026</time>
             <span class="post__tag">Files</span>
           </div>
@@ -215,9 +223,9 @@
           </div>
         </article>
 
-        <article class="post" id="hana-1-0" data-cat="hana" data-rv>
+        <article class="post" id="hana-1-0" data-cat="product" data-rv>
           <div class="post__meta">
-            <span class="post__cat">HANA Update</span>
+            <span class="post__cat">Product Update</span>
             <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
             <span class="post__tag">Releases</span>
           </div>
@@ -227,9 +235,9 @@
           </div>
         </article>
 
-        <article class="post" id="chat-into-a-deal" data-cat="hana" data-rv>
+        <article class="post" id="chat-into-a-deal" data-cat="product" data-rv>
           <div class="post__meta">
-            <span class="post__cat">HANA Update</span>
+            <span class="post__cat">Product Update</span>
             <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
             <span class="post__tag">Deals</span>
           </div>
@@ -239,9 +247,9 @@
           </div>
         </article>
 
-        <article class="post" id="evidence" data-cat="hana" data-rv>
+        <article class="post" id="evidence" data-cat="product" data-rv>
           <div class="post__meta">
-            <span class="post__cat">HANA Update</span>
+            <span class="post__cat">Product Update</span>
             <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
             <span class="post__tag">Deals</span>
           </div>
@@ -252,9 +260,9 @@
           </div>
         </article>
 
-        <article class="post" id="mandates" data-cat="hana" data-rv>
+        <article class="post" id="mandates" data-cat="product" data-rv>
           <div class="post__meta">
-            <span class="post__cat">HANA Update</span>
+            <span class="post__cat">Product Update</span>
             <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
             <span class="post__tag">Underwriting</span>
           </div>
@@ -264,9 +272,9 @@
           </div>
         </article>
 
-        <article class="post" id="scenarios" data-cat="hana" data-rv>
+        <article class="post" id="scenarios" data-cat="product" data-rv>
           <div class="post__meta">
-            <span class="post__cat">HANA Update</span>
+            <span class="post__cat">Product Update</span>
             <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
             <span class="post__tag">Underwriting</span>
           </div>
