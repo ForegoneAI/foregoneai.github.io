@@ -1435,7 +1435,65 @@
         if (hit) shown++;
       });
       if (empty) empty.hidden = shown > 0;
+      buildToc();
     });
+
+    // "On this page", as on OpenAI's release notes: the rows shown under the
+    // current tab, grouped by date, with the one in view lit
+    const toc = $(".ix-toc");
+    let tocLinks = [];
+    function buildToc() {
+      if (!toc) return;
+      const rows = posts.filter((p) => p.id && !p.classList.contains("is-hidden"));
+      toc.replaceChildren();
+      tocLinks = [];
+      toc.hidden = !rows.length;
+      if (!rows.length) return;
+      const link = (row, text, cls) => {
+        const a = document.createElement("a");
+        a.href = "#" + row.id;
+        a.textContent = text;
+        if (cls) a.className = cls;
+        return a;
+      };
+      const label = document.createElement("p");
+      label.className = "ix-toc__label";
+      label.textContent = "On this page";
+      const list = document.createElement("ul");
+      let group = null, date = null;
+      rows.forEach((row) => {
+        const d = ($(".post__date", row) || {}).textContent || "";
+        if (!group || d !== date) {
+          date = d;
+          const li = document.createElement("li");
+          li.append(link(row, d.trim(), "ix-toc__date"));
+          group = document.createElement("ul");
+          li.append(group);
+          list.append(li);
+        }
+        const li = document.createElement("li");
+        const a = link(row, ($("h3", row) || {}).textContent || row.id);
+        tocLinks.push([row, a]);
+        li.append(a);
+        group.append(li);
+      });
+      toc.append(label, list);
+      markToc();
+    }
+    function markToc() {
+      if (!tocLinks.length) return;
+      const line = innerHeight * 0.3;
+      let cur = tocLinks[0];
+      tocLinks.forEach((pair) => { if (pair[0].getBoundingClientRect().top <= line) cur = pair; });
+      tocLinks.forEach((pair) => pair[1].classList.toggle("is-current", pair === cur));
+    }
+    let tocTick = false;
+    window.addEventListener("scroll", () => {
+      if (tocTick) return;
+      tocTick = true;
+      requestAnimationFrame(() => { tocTick = false; markToc(); });
+    }, { passive: true });
+    buildToc();
 
     // a stream box opens its tab; its #index link does the scrolling
     $$("[data-show]").forEach((box) => {
