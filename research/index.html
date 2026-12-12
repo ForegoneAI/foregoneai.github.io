@@ -110,21 +110,24 @@
 <section class="section section--flush-t">
   <div class="wrap">
     <div class="grid g3 grid--hair" data-rv-stagger="0.06">
-      <div class="card" data-rv>
+      <a class="card card--link" href="#index" data-show="hana" data-rv>
         <span class="card__idx">Stream 01</span>
         <h3 class="d4">HANA Updates</h3>
         <p class="muted">Releases, capabilities and build notes from HANA.</p>
-      </div>
-      <div class="card" data-rv>
+        <span class="card__go">See HANA Updates <span class="arw" aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="card card--link" href="#index" data-show="noesis" data-rv>
         <span class="card__idx">Stream 02</span>
         <h3 class="d4">Noesis Updates</h3>
         <p class="muted">Progress, results and releases from Noesis.</p>
-      </div>
-      <div class="card" data-rv>
+        <span class="card__go">See Noesis Updates <span class="arw" aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="card card--link" href="#index" data-show="research" data-rv>
         <span class="card__idx">Stream 03</span>
         <h3 class="d4">Research</h3>
         <p class="muted">The technical questions behind the systems we build, and what we see in the field.</p>
-      </div>
+        <span class="card__go">See Research <span class="arw" aria-hidden="true">&rarr;</span></span>
+      </a>
     </div>
   </div>
 </section>
@@ -132,20 +135,18 @@
 <!-- ======================================================================
      Insights index
      ----------------------------------------------------------------------
-     TO PUBLISH A NEW ENTRY: copy one <article class="post"> block below and
-     edit it. Four things to set:
+     TO PUBLISH A NEW ENTRY: copy one <a class="post"> row below and edit it.
+     Newest first. Four things to set:
 
-       1. data-cat  — one of: hana | noesis | research
-                      (this is what the filter tabs match on)
-       2. .post__cat    — the label shown on the row
-       3. .post__date   — publication date
-       4. Delete the <span class="post__tag">Placeholder</span> line and the
-          "post--draft" class once the entry is real.
+       1. data-cat      — one of: hana | noesis | research
+                          (what the tabs and the stream boxes match on)
+       2. .post__cat    — the stream label: HANA Update, Noesis Update or Research
+       3. .post__date   — publication date, e.g. Dec 7, 2026
+       4. .post__tag    — the area, e.g. Deals (delete the line if none)
 
-     Once the entry has its own page, make the row an <a class="post" href>
-     instead of an <article> (see the HANA release notes row). Newest first.
-     HANA release notes all live on one page, product-updates/, newest
-     first; update that row's date and summary when a new release goes up.
+     Every HANA release note on product-updates/ gets a row here too, linking
+     to its entry there (product-updates/#its-id), with its first sentence as
+     the summary. A tab with no rows says "No entries in this stream yet."
      ====================================================================== -->
 <section class="section section--flush-t" id="index">
   <div class="wrap">
@@ -163,37 +164,95 @@
 
     <div class="posts" data-rv-stagger="0.05">
 
-      <a class="post" href="product-updates/" data-cat="hana" data-rv>
+      <a class="post" href="product-updates/#models-and-voice" data-cat="hana" data-rv>
         <div class="post__meta">
           <span class="post__cat">HANA Update</span>
           <span class="post__date">Dec 7, 2026</span>
+          <span class="post__tag">Chat &amp; Voice</span>
         </div>
-        <h3>HANA release notes</h3>
-        <p class="muted">From the HANA 1.0 launch to file editing, deal history, model choice and voice navigation.</p>
-        <span class="post__more">Read release notes <span class="arw" aria-hidden="true">&rarr;</span></span>
+        <h3>Choose a model and navigate by voice</h3>
+        <p class="muted">The chat model picker groups Claude and GPT options by provider, remembers your selection for each chat, and saves your default for future conversations.</p>
       </a>
 
-      <article class="post post--draft" data-cat="noesis" data-rv>
+      <a class="post" href="product-updates/#read-aloud" data-cat="hana" data-rv>
         <div class="post__meta">
-          <span class="post__cat">Noesis Update</span>
-          <span class="post__date">&mdash;</span>
-          <span class="post__tag">Placeholder</span>
+          <span class="post__cat">HANA Update</span>
+          <span class="post__date">Dec 3, 2026</span>
+          <span class="post__tag">Chat &amp; Voice</span>
         </div>
-        <h3>Update title</h3>
-        <p class="muted">One-line summary.</p>
-        <span class="post__more">Read update <span class="arw" aria-hidden="true">&rarr;</span></span>
-      </article>
+        <h3>Read-aloud improvements and other changes</h3>
+        <p class="muted">Read-aloud handles financial terms, dollar amounts, and measurements more naturally, and stops when you leave the page.</p>
+      </a>
 
-      <article class="post post--draft" data-cat="research" data-rv>
+      <a class="post" href="product-updates/#deal-history" data-cat="hana" data-rv>
         <div class="post__meta">
-          <span class="post__cat">Research</span>
-          <span class="post__date">&mdash;</span>
-          <span class="post__tag">Placeholder</span>
+          <span class="post__cat">HANA Update</span>
+          <span class="post__date">Nov 30, 2026</span>
+          <span class="post__tag">Deals</span>
         </div>
-        <h3>Research title</h3>
-        <p class="muted">One-line summary.</p>
-        <span class="post__more">Read paper <span class="arw" aria-hidden="true">&rarr;</span></span>
-      </article>
+        <h3>Pick up where the deal conversation left off</h3>
+        <p class="muted">Questions and answers are saved with the deal and copied to Deal History in the Vault, where the deal file appears beside its conversation.</p>
+      </a>
+
+      <a class="post" href="product-updates/#file-editing" data-cat="hana" data-rv>
+        <div class="post__meta">
+          <span class="post__cat">HANA Update</span>
+          <span class="post__date">Nov 23, 2026</span>
+          <span class="post__tag">Files</span>
+        </div>
+        <h3>Edit Excel files and PDFs in chat</h3>
+        <p class="muted">The build includes file editing directly in a conversation.</p>
+      </a>
+
+      <a class="post" href="product-updates/#hana-1-0" data-cat="hana" data-rv>
+        <div class="post__meta">
+          <span class="post__cat">HANA Update</span>
+          <span class="post__date">Nov 16, 2026</span>
+          <span class="post__tag">Releases</span>
+        </div>
+        <h3>HANA 1.0: From deal files to underwriting</h3>
+        <p class="muted">HANA 1.0 brings deal intake, screening, and underwriting into one workspace.</p>
+      </a>
+
+      <a class="post" href="product-updates/#chat-into-a-deal" data-cat="hana" data-rv>
+        <div class="post__meta">
+          <span class="post__cat">HANA Update</span>
+          <span class="post__date">Nov 16, 2026</span>
+          <span class="post__tag">Deals</span>
+        </div>
+        <h3>Turn a chat into a deal</h3>
+        <p class="muted">Attach your files and select Run as a deal, or say &ldquo;run this as a deal.&rdquo;</p>
+      </a>
+
+      <a class="post" href="product-updates/#evidence" data-cat="hana" data-rv>
+        <div class="post__meta">
+          <span class="post__cat">HANA Update</span>
+          <span class="post__date">Nov 16, 2026</span>
+          <span class="post__tag">Deals</span>
+        </div>
+        <h3>See the evidence behind each figure</h3>
+        <p class="muted">HANA checks extracted values against quoted passages in the source files.</p>
+      </a>
+
+      <a class="post" href="product-updates/#mandates" data-cat="hana" data-rv>
+        <div class="post__meta">
+          <span class="post__cat">HANA Update</span>
+          <span class="post__date">Nov 16, 2026</span>
+          <span class="post__tag">Underwriting</span>
+        </div>
+        <h3>Screen a deal against multiple mandates</h3>
+        <p class="muted">Teams can adopt a firm&rsquo;s published investment criteria, write their own mandate in plain language, or use a mandate informed by research into the deal&rsquo;s market.</p>
+      </a>
+
+      <a class="post" href="product-updates/#scenarios" data-cat="hana" data-rv>
+        <div class="post__meta">
+          <span class="post__cat">HANA Update</span>
+          <span class="post__date">Nov 16, 2026</span>
+          <span class="post__tag">Underwriting</span>
+        </div>
+        <h3>Compare purchase prices across three scenarios</h3>
+        <p class="muted">The underwriting workspace includes Best Return, Balanced, and Safest assumption sets.</p>
+      </a>
 
     </div>
 

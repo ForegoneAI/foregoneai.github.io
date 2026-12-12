@@ -1437,6 +1437,14 @@
       if (empty) empty.hidden = shown > 0;
     });
 
+    // a stream box opens its tab; its #index link does the scrolling
+    $$("[data-show]").forEach((box) => {
+      box.addEventListener("click", () => {
+        const btn = btns.find((b) => b.dataset.filter === box.dataset.show);
+        if (btn) btn.click();
+      });
+    });
+
     // pointer glow on entry cards, same as .card
     if (!COARSE) {
       posts.forEach((p) => {
