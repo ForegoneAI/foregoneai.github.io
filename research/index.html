@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Research &amp; Insights — ForegoneAI</title>
-<meta name="description" content="Selected research, product progress and operating insights from ForegoneAI: build notes, research, field intelligence and product updates.">
+<meta name="description" content="Selected research, product progress and operating insights from ForegoneAI: HANA updates, Noesis updates and research.">
 <meta name="theme-color" content="#08070A">
 <meta property="og:title" content="Research &amp; Insights — ForegoneAI">
 <meta property="og:description" content="Selected research, product progress and operating insights.">
@@ -105,30 +105,25 @@
 </section>
 
 <!-- ======================================================================
-     The four streams — one line each
+     The three streams — one line each, matching the index tabs below
      ====================================================================== -->
 <section class="section section--flush-t">
   <div class="wrap">
-    <div class="grid g2 grid--hair" data-rv-stagger="0.06">
+    <div class="grid g3 grid--hair" data-rv-stagger="0.06">
       <div class="card" data-rv>
         <span class="card__idx">Stream 01</span>
-        <h3 class="d4">HANA Build Notes</h3>
-        <p class="muted">A specific problem, the approach tested, what it revealed.</p>
+        <h3 class="d4">HANA Updates</h3>
+        <p class="muted">Releases, capabilities and build notes from HANA.</p>
       </div>
       <div class="card" data-rv>
         <span class="card__idx">Stream 02</span>
-        <h3 class="d4">Research</h3>
-        <p class="muted">The technical questions behind the systems we build.</p>
+        <h3 class="d4">Noesis Updates</h3>
+        <p class="muted">Progress, results and releases from Noesis.</p>
       </div>
       <div class="card" data-rv>
         <span class="card__idx">Stream 03</span>
-        <h3 class="d4">Field Intelligence</h3>
-        <p class="muted">Structural problems seen in private markets and institutional operations.</p>
-      </div>
-      <div class="card" data-rv>
-        <span class="card__idx">Stream 04</span>
-        <h3 class="d4">Product Updates</h3>
-        <p class="muted">Capabilities, milestones, pilots and releases across HANA.</p>
+        <h3 class="d4">Research</h3>
+        <p class="muted">The technical questions behind the systems we build, and what we see in the field.</p>
       </div>
     </div>
   </div>
@@ -140,17 +135,17 @@
      TO PUBLISH A NEW ENTRY: copy one <article class="post"> block below and
      edit it. Four things to set:
 
-       1. data-cat  — one of: build | research | field | product
-                      (this is what the filter buttons match on)
-       2. .post__cat    — the label shown on the card
+       1. data-cat  — one of: hana | noesis | research
+                      (this is what the filter tabs match on)
+       2. .post__cat    — the label shown on the row
        3. .post__date   — publication date
        4. Delete the <span class="post__tag">Placeholder</span> line and the
           "post--draft" class once the entry is real.
 
-     Once the entry has its own page, make the card an <a class="post" href>
-     instead of an <article> (see the Product Update card). Newest first.
-     Product updates all live on one page, product-updates/, newest first;
-     update that card's date and title when a new release goes up.
+     Once the entry has its own page, make the row an <a class="post" href>
+     instead of an <article> (see the HANA release notes row). Newest first.
+     HANA release notes all live on one page, product-updates/, newest
+     first; update that row's date and summary when a new release goes up.
      ====================================================================== -->
 <section class="section section--flush-t" id="index">
   <div class="wrap">
@@ -161,17 +156,16 @@
 
     <div class="filters" data-rv role="group" aria-label="Filter entries by stream">
       <button class="filter is-on" data-filter="all" type="button">All</button>
-      <button class="filter" data-filter="build" type="button">Build Notes</button>
+      <button class="filter" data-filter="hana" type="button">HANA Updates</button>
+      <button class="filter" data-filter="noesis" type="button">Noesis Updates</button>
       <button class="filter" data-filter="research" type="button">Research</button>
-      <button class="filter" data-filter="field" type="button">Field Intelligence</button>
-      <button class="filter" data-filter="product" type="button">Product Updates</button>
     </div>
 
     <div class="posts" data-rv-stagger="0.05">
 
-      <a class="post" href="product-updates/" data-cat="product" data-rv>
+      <a class="post" href="product-updates/" data-cat="hana" data-rv>
         <div class="post__meta">
-          <span class="post__cat">Product Update</span>
+          <span class="post__cat">HANA Update</span>
           <span class="post__date">Dec 7, 2026</span>
         </div>
         <h3>HANA release notes</h3>
@@ -179,15 +173,15 @@
         <span class="post__more">Read release notes <span class="arw" aria-hidden="true">&rarr;</span></span>
       </a>
 
-      <article class="post post--draft" data-cat="build" data-rv>
+      <article class="post post--draft" data-cat="noesis" data-rv>
         <div class="post__meta">
-          <span class="post__cat">Build Note</span>
+          <span class="post__cat">Noesis Update</span>
           <span class="post__date">&mdash;</span>
           <span class="post__tag">Placeholder</span>
         </div>
-        <h3>Note title</h3>
+        <h3>Update title</h3>
         <p class="muted">One-line summary.</p>
-        <span class="post__more">Read note <span class="arw" aria-hidden="true">&rarr;</span></span>
+        <span class="post__more">Read update <span class="arw" aria-hidden="true">&rarr;</span></span>
       </article>
 
       <article class="post post--draft" data-cat="research" data-rv>
@@ -199,17 +193,6 @@
         <h3>Research title</h3>
         <p class="muted">One-line summary.</p>
         <span class="post__more">Read paper <span class="arw" aria-hidden="true">&rarr;</span></span>
-      </article>
-
-      <article class="post post--draft" data-cat="field" data-rv>
-        <div class="post__meta">
-          <span class="post__cat">Field Intelligence</span>
-          <span class="post__date">&mdash;</span>
-          <span class="post__tag">Placeholder</span>
-        </div>
-        <h3>Observation title</h3>
-        <p class="muted">One-line summary.</p>
-        <span class="post__more">Read observation <span class="arw" aria-hidden="true">&rarr;</span></span>
       </article>
 
     </div>
