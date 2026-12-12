@@ -1533,22 +1533,26 @@ a.post:hover h3 {
   line-height: 1.6;
   color: var(--ink-2);
 }
+.post { position: relative; }
 .post h3 a { color: inherit; }
-.post h3 a:hover {
+/* the whole row opens the note, as on OpenAI's index */
+.post h3 a::before { content: ""; position: absolute; inset: 0; }
+/* opens in a new tab: a north-east arrow after the title */
+.post h3 a[target="_blank"]::after {
+  content: "\2197";
+  display: inline-block;
+  margin-left: .3em;
+  font-family: var(--f-body);
+  font-weight: 400;
+  font-size: .8em;
+  transition: transform .4s var(--e-out);
+}
+.post:hover h3 a {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: .18em;
 }
-.post__more {
-  grid-area: more;
-  justify-self: start;
-  margin-top: 16px;
-  font-size: .9rem;
-  font-weight: 500;
-  color: var(--ink);
-}
-.post__more .arw { display: inline-block; transition: transform .4s var(--e-out); }
-.post__more:hover .arw { transform: translateX(4px); }
+.post:hover h3 a[target="_blank"]::after { transform: translate(2px, -2px); }
 
 /* ==========================================================================
    Build Note page (research/notes/<slug>/), as on OpenAI's article pages:
