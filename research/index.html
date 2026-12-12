@@ -135,18 +135,19 @@
 <!-- ======================================================================
      Insights index
      ----------------------------------------------------------------------
-     TO PUBLISH A NEW ENTRY: copy one <a class="post"> row below and edit it.
-     Newest first. Four things to set:
+     TO PUBLISH A NEW ENTRY: copy one <article class="post"> row below and
+     edit it. Newest first. Things to set:
 
-       1. data-cat      — one of: hana | noesis | research
+       1. id            — short and unique, e.g. deal-history (links can
+                          point straight at it: /research/#deal-history)
+       2. data-cat      — one of: hana | noesis | research
                           (what the tabs and the stream boxes match on)
-       2. .post__cat    — the stream label: HANA Update, Noesis Update or Research
-       3. .post__date   — publication date, e.g. Dec 7, 2026
-       4. .post__tag    — the area, e.g. Deals (delete the line if none)
+       3. .post__cat    — the stream label: HANA Update, Noesis Update or Research
+       4. .post__date   — the date, shown and in datetime="YYYY-MM-DD"
+       5. .post__tag    — the area, e.g. Deals (delete the line if none)
+       6. the title (h3) and the full text, one <p> per paragraph
 
-     Every HANA release note on product-updates/ gets a row here too, linking
-     to its entry there (product-updates/#its-id), with its first sentence as
-     the summary. A tab with no rows says "No entries in this stream yet."
+     A tab with no rows says "No entries in this stream yet."
      ====================================================================== -->
 <section class="section section--flush-t" id="index">
   <div class="wrap">
@@ -164,95 +165,114 @@
 
     <div class="posts" data-rv-stagger="0.05">
 
-      <a class="post" href="product-updates/#models-and-voice" data-cat="hana" data-rv>
+      <article class="post" id="models-and-voice" data-cat="hana" data-rv>
         <div class="post__meta">
           <span class="post__cat">HANA Update</span>
-          <span class="post__date">Dec 7, 2026</span>
+          <time class="post__date" datetime="2026-12-07">Dec 7, 2026</time>
           <span class="post__tag">Chat &amp; Voice</span>
         </div>
         <h3>Choose a model and navigate by voice</h3>
-        <p class="muted">The chat model picker groups Claude and GPT options by provider, remembers your selection for each chat, and saves your default for future conversations.</p>
-      </a>
+        <div class="post__body">
+          <p>The chat model picker groups Claude and GPT options by provider, remembers your selection for each chat, and saves your default for future conversations. Unavailable options show a reason. Voice commands cover opening, finding, organizing, and saving chats, as well as choosing a model.</p>
+        </div>
+      </article>
 
-      <a class="post" href="product-updates/#read-aloud" data-cat="hana" data-rv>
+      <article class="post" id="read-aloud" data-cat="hana" data-rv>
         <div class="post__meta">
           <span class="post__cat">HANA Update</span>
-          <span class="post__date">Dec 3, 2026</span>
+          <time class="post__date" datetime="2026-12-03">Dec 3, 2026</time>
           <span class="post__tag">Chat &amp; Voice</span>
         </div>
         <h3>Read-aloud improvements and other changes</h3>
-        <p class="muted">Read-aloud handles financial terms, dollar amounts, and measurements more naturally, and stops when you leave the page.</p>
-      </a>
+        <div class="post__body">
+          <p>Read-aloud handles financial terms, dollar amounts, and measurements more naturally, and stops when you leave the page. Location is requested only when a question needs it. The standalone <strong>Think deeper</strong> control has been removed.</p>
+        </div>
+      </article>
 
-      <a class="post" href="product-updates/#deal-history" data-cat="hana" data-rv>
+      <article class="post" id="deal-history" data-cat="hana" data-rv>
         <div class="post__meta">
           <span class="post__cat">HANA Update</span>
-          <span class="post__date">Nov 30, 2026</span>
+          <time class="post__date" datetime="2026-11-30">Nov 30, 2026</time>
           <span class="post__tag">Deals</span>
         </div>
         <h3>Pick up where the deal conversation left off</h3>
-        <p class="muted">Questions and answers are saved with the deal and copied to Deal History in the Vault, where the deal file appears beside its conversation.</p>
-      </a>
+        <div class="post__body">
+          <p>Questions and answers are saved with the deal and copied to <strong>Deal History</strong> in the Vault, where the deal file appears beside its conversation. Reopening a deal from history starts a spoken recap. The <strong>Deals</strong> link takes you directly to your latest deal. Files held for recent chats remain in the browser between visits and clear when you sign out.</p>
+        </div>
+      </article>
 
-      <a class="post" href="product-updates/#file-editing" data-cat="hana" data-rv>
+      <article class="post" id="file-editing" data-cat="hana" data-rv>
         <div class="post__meta">
           <span class="post__cat">HANA Update</span>
-          <span class="post__date">Nov 23, 2026</span>
+          <time class="post__date" datetime="2026-11-23">Nov 23, 2026</time>
           <span class="post__tag">Files</span>
         </div>
         <h3>Edit Excel files and PDFs in chat</h3>
-        <p class="muted">The build includes file editing directly in a conversation.</p>
-      </a>
+        <div class="post__body">
+          <p>The build includes file editing directly in a conversation. For Excel, HANA preserves formulas, recalculates the workbook, and flags implausible figures. PDF edits include reordering or rotating pages, adding pages, highlighting passages, and replacing or blacking out text. The edit card brings the download, warnings, and <strong>Run as a deal and screen it</strong> action together.</p>
+        </div>
+      </article>
 
-      <a class="post" href="product-updates/#hana-1-0" data-cat="hana" data-rv>
+      <article class="post" id="hana-1-0" data-cat="hana" data-rv>
         <div class="post__meta">
           <span class="post__cat">HANA Update</span>
-          <span class="post__date">Nov 16, 2026</span>
+          <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
           <span class="post__tag">Releases</span>
         </div>
         <h3>HANA 1.0: From deal files to underwriting</h3>
-        <p class="muted">HANA 1.0 brings deal intake, screening, and underwriting into one workspace.</p>
-      </a>
+        <div class="post__body">
+          <p>HANA 1.0 brings deal intake, screening, and underwriting into one workspace. Start with a PDF or Excel package, trace an extracted figure back to its source, screen the deal against investment criteria, and compare purchase prices under three underwriting scenarios.</p>
+        </div>
+      </article>
 
-      <a class="post" href="product-updates/#chat-into-a-deal" data-cat="hana" data-rv>
+      <article class="post" id="chat-into-a-deal" data-cat="hana" data-rv>
         <div class="post__meta">
           <span class="post__cat">HANA Update</span>
-          <span class="post__date">Nov 16, 2026</span>
+          <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
           <span class="post__tag">Deals</span>
         </div>
         <h3>Turn a chat into a deal</h3>
-        <p class="muted">Attach your files and select Run as a deal, or say &ldquo;run this as a deal.&rdquo;</p>
-      </a>
+        <div class="post__body">
+          <p>Attach your files and select <strong>Run as a deal</strong>, or say &ldquo;run this as a deal.&rdquo; If the package appears to contain multiple opportunities, HANA asks whether to create a separate deal for each or read the files together. Adding documents to an existing deal creates a new deal from the full package and preserves the original.</p>
+        </div>
+      </article>
 
-      <a class="post" href="product-updates/#evidence" data-cat="hana" data-rv>
+      <article class="post" id="evidence" data-cat="hana" data-rv>
         <div class="post__meta">
           <span class="post__cat">HANA Update</span>
-          <span class="post__date">Nov 16, 2026</span>
+          <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
           <span class="post__tag">Deals</span>
         </div>
         <h3>See the evidence behind each figure</h3>
-        <p class="muted">HANA checks extracted values against quoted passages in the source files.</p>
-      </a>
+        <div class="post__body">
+          <p>HANA checks extracted values against quoted passages in the source files. In Excel, selecting a cited cell opens the correct sheet and scrolls to the figure. The reader recognizes section headings, gives visible rows priority over hidden ones, and reads currency from cell formatting.</p>
+          <p>Each field shows what the documents support. A projected rent can stay visible as <strong>Uncertain</strong>. Two different purchase prices are marked <strong>Conflicting</strong> for review. A proposed figure whose quotation fails verification is <strong>Withheld</strong>, with the reason shown. Fields can also be marked <strong>Supported</strong>, <strong>Missing</strong>, or <strong>Not applicable</strong>. Verified findings that fall outside the standard deal fields appear alongside them.</p>
+        </div>
+      </article>
 
-      <a class="post" href="product-updates/#mandates" data-cat="hana" data-rv>
+      <article class="post" id="mandates" data-cat="hana" data-rv>
         <div class="post__meta">
           <span class="post__cat">HANA Update</span>
-          <span class="post__date">Nov 16, 2026</span>
+          <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
           <span class="post__tag">Underwriting</span>
         </div>
         <h3>Screen a deal against multiple mandates</h3>
-        <p class="muted">Teams can adopt a firm&rsquo;s published investment criteria, write their own mandate in plain language, or use a mandate informed by research into the deal&rsquo;s market.</p>
-      </a>
+        <div class="post__body">
+          <p>Teams can adopt a firm&rsquo;s published investment criteria, write their own mandate in plain language, or use a mandate informed by research into the deal&rsquo;s market. HANA checks the deal against every mandate and ranks the results by fit. Context from the deal conversation carries into screening and the summary.</p>
+        </div>
+      </article>
 
-      <a class="post" href="product-updates/#scenarios" data-cat="hana" data-rv>
+      <article class="post" id="scenarios" data-cat="hana" data-rv>
         <div class="post__meta">
           <span class="post__cat">HANA Update</span>
-          <span class="post__date">Nov 16, 2026</span>
+          <time class="post__date" datetime="2026-11-16">Nov 16, 2026</time>
           <span class="post__tag">Underwriting</span>
         </div>
         <h3>Compare purchase prices across three scenarios</h3>
-        <p class="muted">The underwriting workspace includes Best Return, Balanced, and Safest assumption sets.</p>
-      </a>
+        <div class="post__body">
+          <p>The underwriting workspace includes <strong>Best Return</strong>, <strong>Balanced</strong>, and <strong>Safest</strong> assumption sets. Each calculates a purchase price for a target internal rate of return while applying a minimum debt service coverage ratio. Missing inputs can be estimated. HANA selects a scenario and draws the figures in its explanation from that set. A single loan control lets you compare interest-only financing with an amortizing loan and see the effect in the sidebar.</p>
+        </div>
+      </article>
 
     </div>
 

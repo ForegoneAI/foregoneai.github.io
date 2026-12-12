@@ -1458,112 +1458,6 @@
   }
 
   /* ======================================================================
-     12b. Release notes — tabs, sort, search, "Show more" and Share
-     ----------------------------------------------------------------------
-     research/product-updates/. A tab can be preselected with ?tag=deals.
-     ====================================================================== */
-  function releaseNotes() {
-    const list = $(".rl-list");
-    if (!list) return;
-    const items = $$(".rl-item", list);
-    const tabs = $$(".rl-tabs [data-tag]");
-    const search = $(".rl-search input");
-    const sort = $(".rl-sort");
-    const empty = $(".rl-empty");
-    let tag = "all";
-    let query = "";
-    let newest = true;
-
-    const wanted = new URLSearchParams(location.search).get("tag");
-    if (wanted && tabs.some((b) => b.dataset.tag === wanted)) tag = wanted;
-
-    const apply = () => {
-      let shown = 0;
-      items.forEach((it) => {
-        const hit = (tag === "all" || it.dataset.tag === tag) &&
-          (!query || it.textContent.toLowerCase().includes(query));
-        it.hidden = !hit;
-        if (hit) shown++;
-      });
-      tabs.forEach((b) => {
-        const on = b.dataset.tag === tag;
-        b.classList.toggle("is-on", on);
-        b.setAttribute("aria-pressed", String(on));
-      });
-      if (empty) empty.hidden = shown > 0;
-      fold(); // rows a tab or search just revealed get measured now
-    };
-
-    tabs.forEach((b) => b.addEventListener("click", () => {
-      tag = b.dataset.tag;
-      const url = new URL(location.href);
-      if (tag === "all") url.searchParams.delete("tag");
-      else url.searchParams.set("tag", tag);
-      history.replaceState(history.state, "", url.pathname + url.search);
-      apply();
-    }));
-
-    if (search) search.addEventListener("input", () => {
-      query = search.value.trim().toLowerCase();
-      apply();
-    });
-
-    if (sort) sort.addEventListener("click", () => {
-      newest = !newest;
-      list.append(...(newest ? items : items.slice().reverse()));
-      const label = newest ? "Newest first" : "Oldest first";
-      sort.firstChild.textContent = label + " ";
-      sort.setAttribute("aria-label", "Sort: " + label.toLowerCase());
-      sort.lastElementChild.innerHTML = newest ? "&#8595;" : "&#8593;";
-    });
-
-    // fold long entries to four lines; short ones stay whole with no button
-    const fold = () => {
-      items.forEach((it) => {
-        const body = $(".rl-body", it);
-        const more = $(".rl-more", it);
-        if (it.hidden || !body || !more || more.getAttribute("aria-expanded") === "true") return;
-        body.classList.add("is-folded");
-        const long = body.scrollHeight > body.clientHeight + 4;
-        body.classList.toggle("is-folded", long);
-        more.hidden = !long;
-      });
-    };
-    items.forEach((it) => {
-      const body = $(".rl-body", it);
-      const more = $(".rl-more", it);
-      if (!body || !more) return;
-      more.setAttribute("aria-expanded", "false");
-      more.addEventListener("click", () => {
-        const open = more.getAttribute("aria-expanded") !== "true";
-        more.setAttribute("aria-expanded", String(open));
-        body.classList.toggle("is-folded", !open);
-        more.textContent = open ? "Show less" : "Show more";
-      });
-    });
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fold);
-    window.addEventListener("load", fold, { once: true });
-
-    // Share copies a link straight to the entry
-    $$(".rl-share", list).forEach((btn) => {
-      btn.addEventListener("click", async () => {
-        const it = btn.closest(".rl-item");
-        const link = location.origin + location.pathname + "#" + it.id;
-        try {
-          await navigator.clipboard.writeText(link);
-          btn.textContent = "Link copied";
-        } catch (err) {
-          window.prompt("Copy this link:", link);
-          return;
-        }
-        setTimeout(() => (btn.textContent = "Share"), 1600);
-      });
-    });
-
-    apply();
-  }
-
-  /* ======================================================================
      12c. Section links — land on a section without a #id in the URL
      ----------------------------------------------------------------------
      Links like "#index" or "../contact/#partnership" would leave the #id in
@@ -1639,7 +1533,7 @@
   function init() {
     nav(); progress(); reveals(); heroLines(); decode();
     cardGlow(); heroForm(); constellations(); field(); marquee();
-    forms(); insightFilters(); releaseNotes(); sectionLinks(); year();
+    forms(); insightFilters(); sectionLinks(); year();
     document.documentElement.classList.add("js-ready");
   }
 
