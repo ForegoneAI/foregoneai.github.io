@@ -1564,6 +1564,15 @@ a.post:hover h3 {
    ========================================================================== */
 .note { padding: calc(var(--nav-h) + clamp(40px, 6vw, 88px)) 0 var(--sec-y); }
 .note__in { max-width: 760px; }
+.note__back {
+  display: inline-flex;
+  gap: 8px;
+  font-size: .9rem;
+  color: var(--ink-3);
+  margin-bottom: clamp(36px, 5vw, 64px);
+  transition: color .3s var(--e-out);
+}
+.note__back:hover { color: var(--ink); }
 .note__meta {
   display: flex;
   flex-wrap: wrap;

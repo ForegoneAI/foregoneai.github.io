@@ -1517,23 +1517,6 @@
   }
 
   /* ======================================================================
-     12b. Note pages — Older / Newer swap the page in place
-     ----------------------------------------------------------------------
-     A note opens in its own tab from /research/, with nothing to go back to.
-     Moving between notes replaces the page instead of adding to history, so
-     Back stays unavailable there too. Ctrl/Cmd-click still opens a new tab.
-     ====================================================================== */
-  function noteSteps() {
-    $$("a.note__step").forEach((a) => {
-      a.addEventListener("click", (e) => {
-        if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-        e.preventDefault();
-        location.replace(a.href);
-      });
-    });
-  }
-
-  /* ======================================================================
      12c. Section links — land on a section without a #id in the URL
      ----------------------------------------------------------------------
      Links like "#index" or "../contact/#partnership" would leave the #id in
@@ -1609,7 +1592,7 @@
   function init() {
     nav(); progress(); reveals(); heroLines(); decode();
     cardGlow(); heroForm(); constellations(); field(); marquee();
-    forms(); insightFilters(); noteSteps(); sectionLinks(); year();
+    forms(); insightFilters(); sectionLinks(); year();
     document.documentElement.classList.add("js-ready");
   }
 
