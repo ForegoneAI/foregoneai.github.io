@@ -1651,18 +1651,23 @@ a.post:hover h3 {
   transition: background .4s var(--e-out);
 }
 a.note__step:hover { background: var(--bg-1); }
-.note__step--older { text-align: right; align-items: flex-end; }
+.note__step--newer { text-align: right; align-items: flex-end; }
 .note__step-label {
+  display: inline-flex;
+  align-items: center;
   font-family: var(--f-mono);
   font-size: .62rem;
   letter-spacing: .16em;
   text-transform: uppercase;
-  color: var(--ink-4);
+  color: var(--ink-2);
 }
 .note__step-title { font-weight: 500; color: var(--ink); line-height: 1.35; }
+.note__step .arw { display: inline-block; font-family: var(--f-body); font-size: 1.15rem; line-height: 1; letter-spacing: 0; color: var(--ink); vertical-align: -2px; margin: 0 4px; transition: transform .4s var(--e-out); }
+a.note__step--older:hover .arw { transform: translateX(-4px); }
+a.note__step--newer:hover .arw { transform: translateX(4px); }
 @media (max-width: 600px) {
   .note__nav { grid-template-columns: 1fr; }
-  .note__step--older { text-align: left; align-items: flex-start; }
+  .note__step--newer { text-align: left; align-items: flex-start; }
 }
 
 /* unpublished template entry — visibly provisional, never mistakable for live work */
