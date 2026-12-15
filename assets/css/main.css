@@ -1539,24 +1539,6 @@ a.post:hover h3 {
 }
 .post { position: relative; }
 .post h3 a { color: inherit; }
-/* product badge (e.g. NOESIS): solid, so the product name reads at a glance */
-.brand-badge {
-  display: inline-block;
-  vertical-align: .2em;
-  margin-right: .5em;
-  padding: 4px 10px 3px;
-  border-radius: 100px;
-  background: var(--ink);
-  color: var(--bg);
-  font-family: var(--f-mono);
-  font-size: .68rem;
-  font-weight: 600;
-  letter-spacing: .18em;
-  line-height: 1.2;
-  text-transform: uppercase;
-}
-.brand-badge--lg { font-size: .8rem; padding: 6px 14px 5px; margin: 0; vertical-align: 0; }
-.note__brand { margin: 0 0 16px; }
 /* the whole row opens the note, as on OpenAI's index */
 .post h3 a::before { content: ""; position: absolute; inset: 0; }
 /* opens in a new tab: a north-east arrow after the title */
